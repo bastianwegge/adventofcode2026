@@ -1,0 +1,16 @@
+{
+  "name": "aoc26-02",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.ts",
+    "check": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "7.0.2"
+  },
+  "volta": {
+    "node": "24.23.0"
+  }
+}
