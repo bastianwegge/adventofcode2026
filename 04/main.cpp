@@ -50,8 +50,10 @@ int main(int argc, char** argv) {
     long total = 0;
     bool allPassed = true;
     size_t index = 0;
+    std::string giantBarcode;
     std::string line;
     while (std::getline(file, line)) {
+        giantBarcode += line;
         if (line.empty()) continue;
         const int result = minInstructions(line);
         total += result;
@@ -64,6 +66,10 @@ int main(int argc, char** argv) {
         ++index;
     }
 
-    std::cout << "total: " << total << '\n';
+    std::cout << "task1: total: " << total << '\n';
+
+    int task2 = minInstructions(giantBarcode);
+    std::cout << "task2: total: " << task2 << '\n';
+
     return allPassed ? 0 : 1;
 }
