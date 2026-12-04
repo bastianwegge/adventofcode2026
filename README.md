@@ -6,3 +6,4 @@ This year for advent of code I'm switching languages and shells.
 
 - Day1: bash
 - Day2: TypeScript
+- Day3: JavaScript
